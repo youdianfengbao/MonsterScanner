@@ -1,0 +1,10 @@
+{
+  "Author": "MonsterScanner",
+  "Name": "MonsterScanner",
+  "Punchline": "Simple monster scanner with vnavmesh navigation",
+  "Description": "Scan for any named monster, display found instances with coordinates and navigation buttons. Supports multiple instances of the same monster name using ObjectId-based tracking.",
+  "Version": "0.0.0.3",
+  "InternalName": "MonsterScanner",
+  "ApplicableVersion": "any",
+  "Tags": ["Scan", "Navigation", "vnavmesh"]
+}
